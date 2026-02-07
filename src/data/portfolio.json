@@ -1,0 +1,148 @@
+{
+  "hero": {
+    "title": "DEVOPS\nINFRA",
+    "subtitle": "RUKMANGHAN S — DEVOPS ENGINEER 2026",
+    "badge": "AUTOMATION"
+  },
+  "bio": {
+    "title": "Devops Engineer",
+    "subtitle": "Rukmanghan S",
+    "description": "I focus on building resilient, scalable, and automated cloud infrastructures. I specialize in CI/CD, Kubernetes orchestration, and Infrastructure as Code to remove technical friction.",
+    "portrait": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=800",
+    "history": [
+      { "org": "AWS", "role": "Cloud Architect", "year": "2020" },
+      { "org": "GCP", "role": "Site Reliability Engineer", "year": "2022" },
+      { "org": "K8s", "role": "Lead Devops Engineer", "year": "2024" }
+    ]
+  },
+  "process": {
+    "title": "Lifecycle",
+    "description": "Ensuring zero-friction delivery pipelines through automated testing and monitoring.",
+    "nodes": [
+      "PLAN",
+      "BUILD",
+      "INTEGRATE",
+      "TEST",
+      "DEPLOY",
+      "MONITOR",
+      "SCALE",
+      "SECURE"
+    ]
+  },
+  "caseStudies": [
+    {
+      "id": "kubernetes-case",
+      "number": "01",
+      "badge": "INFRASTRUCTURE",
+      "title": "K8s Migration",
+      "subtitle": "Achieving 99.9% availability through automated orchestration.",
+      "description": "OBJECTIVE: Migrate mission-critical microservices to a self-healing EKS infrastructure.\n\nMETHOD: Leveraging Helm and ArgoCD for GitOps-driven deployments and zero-downtime scaling.",
+      "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1200"
+    },
+    {
+      "id": "cicd-case",
+      "number": "02",
+      "badge": "AUTOMATION",
+      "title": "Pipeline Optimization",
+      "subtitle": "Drastically reducing lead time for production changes.",
+      "description": "FOCUS: Implementing parallel testing and advanced caching in CI/CD pipelines.\n\nIMPACT: Reduced deployment cycles from hours to minutes, enabling high-velocity feature delivery.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200",
+      "reverse": true
+    },
+    {
+      "id": "security-case",
+      "number": "03",
+      "badge": "DEVSECOPS",
+      "title": "Cloud Security",
+      "subtitle": "Implementing zero-trust architecture at the edge.",
+      "description": "OBJECTIVE: Secure container communications and automate compliance auditing.\n\nRESULT: 100% visibility into network traffic and automated remediation of infrastructure vulnerabilities.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200",
+      "dark": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "kubernetes-migration",
+      "title": "The Cloud Bridge",
+      "category": "Infrastructure",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200",
+      "color": "bg-brand-teal",
+      "role": "Lead DevOps",
+      "timeline": "6 Months",
+      "caseStudies": [
+        {
+          "id": "challenge",
+          "number": "01",
+          "badge": "TRANSITION",
+          "title": "Legacy Modernization",
+          "description": "Phasing out monolithic infrastructure in favor of scalable, containerized cloud services.",
+          "image": "https://images.unsplash.com/photo-1510511459019-5dee995d3ff4?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "id": "solution",
+          "number": "02",
+          "badge": "LIFT-OFF",
+          "title": "Automated Deployment",
+          "description": "Standardizing environments through Infrastructure-as-Code and automated provisioning.",
+          "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1200",
+          "reverse": true,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "id": "automation-pipeline",
+      "title": "FlowEngine",
+      "category": "CI/CD Pipeline",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&q=80&w=1200",
+      "color": "bg-brand-red",
+      "role": "Automation Architect",
+      "timeline": "4 Months",
+      "caseStudies": [
+        {
+          "id": "complexity",
+          "number": "01",
+          "badge": "LATENCY",
+          "title": "Removing Friction",
+          "description": "Optimizing integration workflows to eliminate bottlenecks and reduce manual intervention.",
+          "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200"
+        }
+      ]
+    },
+    {
+      "id": "cloud-security",
+      "title": "SafeOrbit",
+      "category": "Cybersecurity",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200",
+      "color": "bg-brand-dark",
+      "role": "SecOps Specialist",
+      "timeline": "5 Months",
+      "caseStudies": [
+        {
+          "id": "empathy",
+          "number": "01",
+          "badge": "RESILIENCE",
+          "title": "Hardening Infrastructure",
+          "description": "Securing distributed systems through automated compliance and runtime protection.",
+          "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Let's Scale",
+    "status": "Available for cloud consulting in 2026.",
+    "email": "hello@rukmanghan.design",
+    "linkedin": "linkedin.com/in/rukmanghan-selvakumar",
+    "socials": [
+      { "label": "GitHub", "url": "#" },
+      { "label": "Twitter", "url": "#" },
+      { "label": "Medium", "url": "#" }
+    ]
+  },
+  "aboutPhilosophy": {
+    "title": "Antigravity Ops",
+    "description": "Infrastructure should be invisible. By removing technical debt and bridging the gap between dev and ops, we create a weightless environment for high-velocity innovation.\n\nMy approach combines rigorous SRE principles with high-fidelity automation to ensure every deployment feels deliberate and risk-free.",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=1200"
+  }
+}

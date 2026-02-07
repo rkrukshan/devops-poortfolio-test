@@ -1,26 +1,81 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-brand-teal: #5EB5D7;
+  --color-brand-cyan: #0ea5e9;
+  --color-brand-red: #ef4444;
+  --color-brand-dark: #1a1a1a;
+  --color-glass: rgba(255, 255, 255, 0.05);
+
+  --animate-float: float 6s ease-in-out infinite;
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --accent: #5EB5D7;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1a1a1a;
+    --foreground: #f8fafc;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bg-intro {
+  background-color: #5EB5D7;
+  position: relative;
+  overflow: hidden;
+}
+
+.ux-bg-shape {
+  position: absolute;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  font-size: 60vw;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.04);
+  line-height: 0.8;
+  user-select: none;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@layer components {
+    .glass-morphism {
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+    }
+}
+
+@keyframes nav-reveal {
+  from { opacity: 0; transform: translate(-50%, 20px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.animate-nav-reveal {
+  animation: nav-reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
